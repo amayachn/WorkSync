@@ -1,0 +1,19 @@
+
+# Environment variables and credentials
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Backup files
+*.bak
+*.old
